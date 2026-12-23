@@ -20,8 +20,10 @@ const AppliedJobs = ({ appliedJobs }) => {
             <p className="text-gray-500">{job.company}</p>
             <p className="text-gray-400">• {job.jobType}</p>
           </div>
-
-          <p className="pt-5 text-gray-400  md:text-lg text-md">
+          <div className="pt-4 text-gray-300 text-md">
+            Applied on: {job.appliedAt}
+          </div>
+          <p className="pt-3 text-gray-400  md:text-lg text-md">
             Compensation:{" "}
             <span className="md:text-[18px] text-[15px] text-gray-200 ">
               {job.salary}
